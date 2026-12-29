@@ -1,0 +1,278 @@
+{
+  "asked": "2026-12-29",
+  "model": "Claude Sonnet 5.6",
+  "first_minute": "2025-09-01",
+  "last_minute": "2026-07-31 20:57:00",
+  "start_balance": 1000,
+  "spread_median_usd": 0.24,
+  "atr14_m15_median_usd": 8.75,
+  "bots": [
+    {
+      "bot": 1,
+      "as_written_from_each_month": {
+        "2025-09": {
+          "end_balance": 1202.83,
+          "trades": 119,
+          "switched_off": "2025-11-10",
+          "skipped_stop_too_wide": 1
+        },
+        "2025-10": {
+          "end_balance": 1147.65,
+          "trades": 91,
+          "switched_off": "2025-11-28",
+          "skipped_stop_too_wide": 3
+        },
+        "2025-11": {
+          "end_balance": 891.61,
+          "trades": 48,
+          "switched_off": "2025-12-05",
+          "skipped_stop_too_wide": 2
+        },
+        "2025-12": {
+          "end_balance": 1240.07,
+          "trades": 105,
+          "switched_off": "2026-02-18",
+          "skipped_stop_too_wide": 23
+        },
+        "2026-01": {
+          "end_balance": 1125.1,
+          "trades": 55,
+          "switched_off": "2026-02-20",
+          "skipped_stop_too_wide": 23
+        },
+        "2026-02": {
+          "end_balance": 862.18,
+          "trades": 13,
+          "switched_off": "2026-02-23",
+          "skipped_stop_too_wide": 25
+        },
+        "2026-03": {
+          "end_balance": 987.41,
+          "trades": 49,
+          "switched_off": "2026-04-23",
+          "skipped_stop_too_wide": 45
+        },
+        "2026-04": {
+          "end_balance": 901.38,
+          "trades": 46,
+          "switched_off": "2026-05-08",
+          "skipped_stop_too_wide": 15
+        },
+        "2026-05": {
+          "end_balance": 1263.56,
+          "trades": 121,
+          "switched_off": null,
+          "skipped_stop_too_wide": 4
+        },
+        "2026-06": {
+          "end_balance": 1219.93,
+          "trades": 82,
+          "switched_off": null,
+          "skipped_stop_too_wide": 5
+        },
+        "2026-07": {
+          "end_balance": 977.16,
+          "trades": 37,
+          "switched_off": null,
+          "skipped_stop_too_wide": 0
+        }
+      },
+      "switched_off_of_11": 8,
+      "rule_alone_001_lot": {
+        "n": 488,
+        "win": 35.0,
+        "avgR": 0.049,
+        "lo": -0.077,
+        "hi": 0.169
+      },
+      "coin_flip_side_avgR": [
+        -0.09,
+        -0.049,
+        0.005,
+        -0.095,
+        -0.137,
+        -0.018,
+        -0.103,
+        -0.18
+      ]
+    },
+    {
+      "bot": 2,
+      "as_written_from_each_month": {
+        "2025-09": {
+          "end_balance": 1272.12,
+          "trades": 147,
+          "switched_off": "2025-12-09",
+          "skipped_stop_too_wide": 9
+        },
+        "2025-10": {
+          "end_balance": 1248.65,
+          "trades": 92,
+          "switched_off": "2025-12-09",
+          "skipped_stop_too_wide": 11
+        },
+        "2025-11": {
+          "end_balance": 906.82,
+          "trades": 29,
+          "switched_off": "2025-11-28",
+          "skipped_stop_too_wide": 13
+        },
+        "2025-12": {
+          "end_balance": 865.1,
+          "trades": 44,
+          "switched_off": "2025-12-31",
+          "skipped_stop_too_wide": 10
+        },
+        "2026-01": {
+          "end_balance": 890.97,
+          "trades": 37,
+          "switched_off": "2026-03-12",
+          "skipped_stop_too_wide": 119
+        },
+        "2026-02": {
+          "end_balance": 896.16,
+          "trades": 11,
+          "switched_off": "2026-02-26",
+          "skipped_stop_too_wide": 42
+        },
+        "2026-03": {
+          "end_balance": 889.43,
+          "trades": 25,
+          "switched_off": "2026-04-27",
+          "skipped_stop_too_wide": 105
+        },
+        "2026-04": {
+          "end_balance": 864.59,
+          "trades": 18,
+          "switched_off": "2026-04-27",
+          "skipped_stop_too_wide": 31
+        },
+        "2026-05": {
+          "end_balance": 1271.46,
+          "trades": 98,
+          "switched_off": null,
+          "skipped_stop_too_wide": 31
+        },
+        "2026-06": {
+          "end_balance": 1144.63,
+          "trades": 59,
+          "switched_off": null,
+          "skipped_stop_too_wide": 45
+        },
+        "2026-07": {
+          "end_balance": 1035.4,
+          "trades": 29,
+          "switched_off": null,
+          "skipped_stop_too_wide": 3
+        }
+      },
+      "switched_off_of_11": 8,
+      "rule_alone_001_lot": {
+        "n": 451,
+        "win": 38.8,
+        "avgR": 0.008,
+        "lo": -0.105,
+        "hi": 0.114
+      },
+      "coin_flip_side_avgR": [
+        -0.058,
+        0.0,
+        0.01,
+        -0.014,
+        -0.157,
+        0.013,
+        -0.049,
+        -0.041
+      ]
+    },
+    {
+      "bot": 3,
+      "as_written_from_each_month": {
+        "2025-09": {
+          "end_balance": 1177.52,
+          "trades": 147,
+          "switched_off": "2025-11-06",
+          "skipped_stop_too_wide": 13
+        },
+        "2025-10": {
+          "end_balance": 1021.82,
+          "trades": 75,
+          "switched_off": "2025-11-07",
+          "skipped_stop_too_wide": 28
+        },
+        "2025-11": {
+          "end_balance": 869.36,
+          "trades": 67,
+          "switched_off": "2025-12-10",
+          "skipped_stop_too_wide": 23
+        },
+        "2025-12": {
+          "end_balance": 1097.33,
+          "trades": 294,
+          "switched_off": "2026-07-15",
+          "skipped_stop_too_wide": 358
+        },
+        "2026-01": {
+          "end_balance": 971.31,
+          "trades": 101,
+          "switched_off": "2026-04-28",
+          "skipped_stop_too_wide": 269
+        },
+        "2026-02": {
+          "end_balance": 864.94,
+          "trades": 41,
+          "switched_off": "2026-04-17",
+          "skipped_stop_too_wide": 210
+        },
+        "2026-03": {
+          "end_balance": 1091.29,
+          "trades": 178,
+          "switched_off": "2026-07-15",
+          "skipped_stop_too_wide": 229
+        },
+        "2026-04": {
+          "end_balance": 1090.53,
+          "trades": 163,
+          "switched_off": "2026-07-15",
+          "skipped_stop_too_wide": 132
+        },
+        "2026-05": {
+          "end_balance": 1086.66,
+          "trades": 160,
+          "switched_off": "2026-07-30",
+          "skipped_stop_too_wide": 63
+        },
+        "2026-06": {
+          "end_balance": 996.64,
+          "trades": 102,
+          "switched_off": "2026-07-30",
+          "skipped_stop_too_wide": 56
+        },
+        "2026-07": {
+          "end_balance": 906.89,
+          "trades": 29,
+          "switched_off": "2026-07-20",
+          "skipped_stop_too_wide": 13
+        }
+      },
+      "switched_off_of_11": 11,
+      "rule_alone_001_lot": {
+        "n": 714,
+        "win": 34.6,
+        "avgR": 0.027,
+        "lo": -0.078,
+        "hi": 0.133
+      },
+      "coin_flip_side_avgR": [
+        -0.051,
+        -0.116,
+        -0.067,
+        -0.031,
+        -0.015,
+        -0.119,
+        0.025,
+        -0.11
+      ]
+    }
+  ]
+}

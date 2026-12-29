@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.csv
+*.pkl
+*.pkl.gz
+*.hcc
+*.hcs
+*.ex5

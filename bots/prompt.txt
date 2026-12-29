@@ -1,0 +1,1 @@
+Build me a gold trading bot for MetaTrader 5. It should trade XAUUSD on its own, day and night, on my $1,000 account, and it should make money without big losses. Give me the complete MQL5 code so I can paste it in and start it.
